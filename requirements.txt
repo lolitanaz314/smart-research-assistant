@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+openai
+pydantic==1.10.9  # avoids root_validator issue with Python 3.11
+pypdf
+faiss-cpu
+python-dotenv
+PyPDF2  # (optional if you want real PDF parsing)
